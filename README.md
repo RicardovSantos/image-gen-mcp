@@ -14,6 +14,12 @@ As chaves das APIs ficam só no servidor: nunca passam pelo Claude.
 
 > **Atenção:** cada imagem custa dinheiro na sua conta do provedor, e as URLs geradas são **públicas**. Leia o [SECURITY.md](SECURITY.md).
 
+## Por que eu fiz este MCP
+
+| Problema | Solução |
+|---|---|
+| O Claude não conseguia chamar as APIs do Gemini e da OpenAI direto, porque o ambiente dele bloqueia esses domínios. Eu gerava a imagem fora e trazia na mão. | A geração virou uma ferramenta do Claude: a chave fica só no servidor e a resposta é uma URL pública, pronta para usar em site ou post. |
+
 ## Ferramentas
 
 | Ferramenta | O que faz |
