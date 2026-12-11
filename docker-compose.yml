@@ -1,0 +1,11 @@
+services:
+  image-gen-mcp:
+    build: .
+    env_file: .env          # copie .env.example para .env e preencha
+    ports:
+      - "127.0.0.1:8080:8080"   # só local; para expor, use proxy reverso com HTTPS
+    volumes:
+      - imagens:/data/imagens   # imagens geradas e registro.db
+    restart: unless-stopped
+volumes:
+  imagens:
